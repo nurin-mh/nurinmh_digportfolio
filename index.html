@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nurin Mardiana | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3effc;--card:#fff;--ink:#2e1a47;--soft:#625278;--pink:#c2286b;--lilac:#cbb8f5;--butter:#ffe08a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+a{color:var(--pink)}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;gap:22px;padding-top:22px;padding-bottom:10px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center;padding-top:50px;padding-bottom:40px}
+h1{font-size:clamp(2.8rem,8vw,5.4rem);font-weight:800;letter-spacing:-.03em;margin-bottom:20px}
+.hero p{max-width:34em;color:var(--soft)}
+.btn{display:inline-block;margin:24px 10px 0 0;padding:11px 24px;border-radius:99px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
+.btn.alt{background:var(--butter);color:var(--ink)}
+.photo{aspect-ratio:3/4;border-radius:999px 999px 24px 24px;background:var(--lilac);box-shadow:14px 14px 0 var(--butter);overflow:hidden;display:grid;place-items:center;text-align:center;max-width:320px;width:100%;justify-self:center}
+.photo img,.slide img,.slide video,.slide iframe{width:100%;height:100%;object-fit:cover;border:0}
+section{padding-top:70px}
+h2{font-size:2.2rem;margin-bottom:26px}
+.project{background:var(--card);border-radius:28px;padding:28px;margin-bottom:28px}
+h3{font-size:1.45rem;margin-bottom:8px}
+.when{color:var(--soft);font-size:.92rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:20px}
+.slide{aspect-ratio:16/10;border-radius:16px;overflow:hidden;background:var(--bg)}
+.slide.empty{display:grid;place-items:center;border:2px dashed var(--lilac);color:var(--soft);padding:12px;text-align:center}
+.slide video{object-fit:contain;background:#000}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+ul{padding-left:20px}
+li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin-bottom:20px}
+.chips li{background:var(--card);border:1px solid var(--lilac);border-radius:99px;padding:4px 14px;margin:0}
+footer{margin-top:80px;background:var(--ink);color:#fff;padding:50px 0}
+footer a{color:var(--butter);margin-right:20px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="wrap">
+<a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</nav>
+
+<header class="wrap hero">
+<div>
+<h1>Hi, I’m Nurin Mardiana.</h1>
+<p id="intro">A Computer Science (Netcentric Computing) graduate from UiTM. I make web, mobile and IoT systems that help people work faster, from factory floor apps to smart waste bins.</p>
+<a class="btn" href="#projects">See my projects</a>
+<a class="btn alt" href="mailto:nurinmaira1406@gmail.com">Email me</a>
+</div>
+<div class="photo">Your photo</div>
+</header>
+
+<main class="wrap">
+<section id="projects">
+<h2>Things I’ve built</h2>
+<div id="list"></div>
+</section>
+
+<section id="experience">
+<h2>Experience and education</h2>
+<div class="project">
+<h3>System and Support Engineer intern</h3>
+<p class="when">Perodua Engine Manufacturing, Logistics Department, April to July 2026</p>
+<ul>
+<li>Developed 3 major Power Apps modules in 13 weeks, used by operation teams.</li>
+<li>Digitised Excel and paper records into SharePoint, improving data traceability by 70%.</li>
+<li>Gathered feedback from 12 users, ran UAT, wrote the user manual and trained users.</li>
+</ul>
+</div>
+<div class="cols">
+<div><h3>Bachelor of Computer Science (Hons.) Netcentric Computing</h3><p class="when">UiTM Shah Alam, 2023 to 2026</p><p>CGPA 3.51. Dean’s Award for 3 semesters.</p></div>
+<div><h3>Diploma in Science</h3><p class="when">UiTM Jengka, 2020 to 2023</p><p>CGPA 3.69. Vice Chancellor Award 2023.</p></div>
+<div><h3>Wing Captain, Kolej Melati</h3><p class="when">July 2024 to March 2026</p><p>Looked after the welfare of over 40 residents and helped run 7 college events.</p></div>
+<div><h3>Special Duties Bureau, PERDIPSA</h3><p class="when">March to July 2021</p><p>Helped plan and run 4 events, including logistics setup.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>Java</li><li>C++</li><li>Flutter</li><li>Power Apps</li><li>SharePoint</li><li>MySQL</li><li>Firebase</li><li>Figma</li><li>Git</li><li>Arduino</li><li>Wireshark</li><li>UI/UX design</li></ul>
+<p>Certifications: Fortinet Certified Fundamentals in Cybersecurity; Cisco Networking Academy (IoT and Digital Transformation, Packet Tracer, Cybersecurity).</p>
+<p>Languages: Malay (native), English (fluent, MUET Band 4), Arabic (basic).</p>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2>Let’s talk</h2>
+<a href="mailto:nurinmaira1406@gmail.com">nurinmaira1406@gmail.com</a>
+<a href="https://www.linkedin.com/in/nurinmh-ruslan/">LinkedIn</a>
+</div></footer>
+
+<script>
+fetch("projects.json",{cache:"no-store"}).then(r=>r.json()).then(data=>{
+  if(data.intro) document.getElementById("intro").textContent=data.intro;
+  if(data.photo) document.querySelector(".photo").innerHTML=`<img src="${encodeURI(data.photo)}" alt="Nurin Mardiana">`;
+  document.getElementById("list").innerHTML=(data.projects||[]).map(p=>{
+    const slide=el=>`<div class="slide">${el}</div>`;
+    const photos=(p.photos||[]).filter(Boolean).map(s=>slide(`<img src="${encodeURI(s)}" alt="${p.title} photo" loading="lazy">`));
+    const videos=(p.videos||[]).filter(Boolean).map(s=>slide(`<video src="${encodeURI(s)}" controls preload="metadata"></video>`));
+    const id=(p.youtube||"").match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+    if(id) videos.push(slide(`<iframe src="https://www.youtube.com/embed/${id[1]}" title="${p.title} video" allowfullscreen></iframe>`));
+    const items=photos.concat(videos).join("")||'<div class="slide empty">Photos and videos coming soon</div>';
+    return `<article class="project"><h3>${p.title||""}</h3><p class="when">${p.when||""}</p><p>${p.text||""}</p><div class="gallery">${items}</div></article>`;
+  }).join("");
+}).catch(()=>{document.getElementById("list").textContent="Projects couldn’t load. Check that projects.json is next to index.html and is valid."});
+</script>
+</body>
+</html>
