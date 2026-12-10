@@ -1,0 +1,30 @@
+{
+  "intro": "A Computer Science (Netcentric Computing) graduate from UiTM. I make web, mobile and IoT systems that help people work faster, from factory floor apps to smart waste bins.",
+  "photo": "",
+  "projects": [
+    {
+      "title": "Waste Hub",
+      "when": "Final year project, March 2025 to March 2026",
+      "text": "Web-based waste management with IoT sensors, Firebase real-time monitoring, automatic alerts, Google Maps route planning and multi-role dashboards.",
+      "photos": [],
+      "videos": [],
+      "youtube": ""
+    },
+    {
+      "title": "SPC Logistics System",
+      "when": "Perodua internship, 2026",
+      "text": "Power Apps system on SharePoint with Childpart Assembly, Raw Cast Calling and Finish Good modules.",
+      "photos": [],
+      "videos": [],
+      "youtube": ""
+    },
+    {
+      "title": "TapauLicious",
+      "when": "2024",
+      "text": "Food delivery web system for UiTM students to order from campus vendors, with order tracking.",
+      "photos": [],
+      "videos": [],
+      "youtube": ""
+    }
+  ]
+}
